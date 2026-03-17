@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1945737_ipinfo_0.admin" name="x_1945737_ipinfo_0.admin">1d058cf7472fbe50cf78a3bf016d43bf</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 08:40:03</sys_created_on>
+        <sys_id>91058cf7472fbe50cf78a3bf016d43c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1d058cf7472fbe50cf78a3bf016d43bf</sys_name>
+        <sys_package display_value="IPInfo Spoke" source="x_1945737_ipinfo_0">4d058cf7472fbe50cf78a3bf016d437b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPInfo Spoke">4d058cf7472fbe50cf78a3bf016d437b</sys_scope>
+        <sys_update_name>sys_embedded_help_role_91058cf7472fbe50cf78a3bf016d43c4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 08:40:03</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
